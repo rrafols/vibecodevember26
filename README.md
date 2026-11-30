@@ -1,6 +1,6 @@
 # vibecodevember ’26
 
-Daily generative vibecoded pieces made with [three.js](https://threejs.org) for November 2026, by **bp ^ fzn**.
+Daily generative vibecoded  pieces made with [three.js](https://threejs.org) for November 2026, by **bp ^ fzn**.
 
 All the entries share one stage and one mood: a near-black background, bone-white ink, a single ember accent, and the same lighting, bloom, film grain, vignette, camera drift and typography. Each day only adds its own scene on top, so most entries are a few dozen lines of code.
 
@@ -39,6 +39,7 @@ Every entry builds to **one self-contained HTML file**, with three.js, shaders, 
 | [<img src="docs/videos/27.jpg" width="220">](docs/videos/27.mp4) | **27 — aurora**<br>A winter night by a lake: seamless red curtains of aurora (rose hem, red body, crimson crown) glowing over a raymarched snowy range; their light tints the snow and the water. Fireflies dance low over the lake on looping paths, trailing light. A starry sky and the Milky Way, all mirrored in the rippling lake. | hover: the curtains drift and lean · click the lake: a stone thrown in, rings spreading · click the sky: a substorm, they flare and race |
 | [<img src="docs/videos/28.jpg" width="220">](docs/videos/28.mp4) | **28 — thin ice**<br>Black ice on a frozen lake at night, mirroring the stars and a distant red aurora, bubbles frozen in at depth. Strikes fracture it the way ice breaks: radial cracks race out, fork and slow, then rings join them; each crack is a glowing plane down through the ice with light running along it. Shards are thrown up, bounce and skate away, mirrored in the surface; the ice slowly heals. | hover: a cold torch on the ice · click: strike it |
 | [<img src="docs/videos/29.jpg" width="220">](docs/videos/29.mp4) | **29 — merger**<br>Two spiral galaxies and a dwarf companion collide: 590k stars on the GPU orbit all three cores (the restricted N-body method behind the Antennae), tearing out tidal tails, a bridge and a shredded stream before the cores sink together and merge. Stars go supernova — a flash that lights the gas, a Sedov–Taylor blast wave that shoves and heats the stars it passes, clumpy ejecta ploughing to a stop — and here and there a star carries its own planets. | click: the star nearest the pointer goes supernova |
+| [<img src="docs/videos/30.jpg" width="220">](docs/videos/30.mp4) | **30 — konstruct**<br>An Apollonian sphere packing, raymarched: spheres nested in every gap between spheres, at every scale, cut into a lace arcade standing in black water, with you in its open heart. 3,800 fireflies flow through it as boids in 24 streams, routed through the holes by the same distance field so none passes through a sphere. The swarm lights the lace as sixteen moving cluster lights with true soft shadows, while a moon rises over the rippling water. | click: fire a firefly · hold and drag: fire a stream along the pointer |
 
 Click a thumbnail for its video. To see an entry live, open `docs/NN.html` in a browser after cloning or downloading the repository; `docs/index.html` is a gallery of all entries.
 
